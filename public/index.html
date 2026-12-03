@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NekoPoi Stream Web</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <button id="brandBtn" class="brand">NekoPoi<span>Web</span></button>
+
+      <form id="searchForm" class="search-box">
+        <input
+          id="searchInput"
+          type="search"
+          placeholder="Cari judul, parody, atau kode..."
+          autocomplete="off"
+        />
+        <button type="submit">Cari</button>
+      </form>
+
+      <button id="randomBtn" class="btn-secondary" type="button">Acak</button>
+    </div>
+
+    <nav class="container nav-tabs" id="navTabs">
+      <button class="tab active" data-tab="home">Beranda</button>
+      <button class="tab" data-tab="latest">Rilis Terbaru</button>
+      <button class="tab" data-tab="categories">Kategori</button>
+      <button class="tab" data-tab="genres">Genre</button>
+      <button class="tab" data-tab="hentai-list">Daftar A-Z</button>
+      <button class="tab" data-tab="schedule">Jadwal</button>
+      <button class="tab" data-tab="history">Riwayat</button>
+    </nav>
+  </header>
+
+  <main class="container main-content">
+    <section id="watchPanel" class="watch-panel hidden"></section>
+    <section id="subFilterBar" class="sub-filter hidden"></section>
+    <div id="statusBox" class="status-box hidden"></div>
+    <section id="contentArea"></section>
+    <div id="paginationBar" class="pagination-bar hidden"></div>
+  </main>
+
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
