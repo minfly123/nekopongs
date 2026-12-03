@@ -1,0 +1,20 @@
+{
+  "name": "nekopoi-web-player",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node api/index.js",
+    "start": "node api/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cheerio": "^1.0.0",
+    "cloudscraper": "^4.6.0",
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
